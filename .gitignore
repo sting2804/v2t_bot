@@ -28,3 +28,7 @@ build/
 # System files
 .DS_Store
 Thumbs.db
+
+# Cloudflare Workers
+.wrangler/
+.dev.vars

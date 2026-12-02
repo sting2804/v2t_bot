@@ -1,0 +1,8 @@
+{
+  "name": "v2t-bot-worker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}

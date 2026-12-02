@@ -1,0 +1,14 @@
+name = "v2t-bot"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+# Секрети (не зберігаються в репозиторії): BOT_TOKEN, ALLOWED_USER_IDS,
+# GROQ_API_KEY (необов'язковий резерв)
+
+[ai]
+binding = "AI"
+
+[observability]
+enabled = true
